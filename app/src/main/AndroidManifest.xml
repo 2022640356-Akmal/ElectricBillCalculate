@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.electricbillcalculate">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_electric"
+        android:label="Electric Bill Calculator"
+        android:roundIcon="@drawable/ic_electric"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ElectricBillCalculate">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="Electric Bill Calculator">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ListActivity"
+            android:exported="false"
+            android:label="Bill History" />
+
+        <activity
+            android:name=".ViewBillActivity"
+            android:exported="false"
+            android:label="Bill Details" />
+
+        <activity
+            android:name=".UpdateBillActivity"
+            android:exported="false"
+            android:label="Update Bill" />
+
+        <activity
+            android:name=".AboutActivity"
+            android:exported="false"
+            android:label="About" />
+
+    </application>
+
+</manifest>

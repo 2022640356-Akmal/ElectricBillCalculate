@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/header_gradient"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="32dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="32dp">
+
+            <TextView
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:background="@drawable/icon_circle"
+                android:gravity="center"
+                android:text="⚡"
+                android:textSize="28sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Electric Bill Calculator"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="ICT602 – Mobile Technology and Development"
+                android:textColor="#D0D0FF"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+        <!-- Student Info Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            android:background="@drawable/card_bg"
+            android:elevation="4dp"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:text="👨‍💻 Developer Information"
+                android:textColor="@color/purple_blue_dark"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <!-- Profile Picture placeholder -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="90dp"
+                    android:layout_height="90dp"
+                    android:background="@drawable/icon_circle"
+                    android:gravity="center"
+                    android:text="👤"
+                    android:textSize="36sp" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:orientation="horizontal">
+                <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="Full Name" android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                <TextView android:id="@+id/tvStudentName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="[Your Full Name]" android:textColor="@color/text_primary" android:textSize="13sp" android:textStyle="bold"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:orientation="horizontal">
+                <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="Student ID" android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                <TextView android:id="@+id/tvStudentId" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="[Your Student ID]" android:textColor="@color/text_primary" android:textSize="13sp" android:textStyle="bold"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:orientation="horizontal">
+                <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="Course Code" android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ICT602" android:textColor="@color/text_primary" android:textSize="13sp" android:textStyle="bold"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:orientation="horizontal">
+                <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="Course Name" android:textColor="@color/text_secondary" android:textSize="13sp"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Mobile Technology and Development" android:textColor="@color/text_primary" android:textSize="13sp" android:textStyle="bold"/>
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="8dp" android:layout_marginBottom="8dp" android:background="@color/purple_blue_light"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_gravity="center"
+                android:text="© 2025 [Your Name]. All rights reserved."
+                android:textColor="@color/text_hint"
+                android:textSize="11sp" />
+
+            <!-- GitHub URL -->
+            <TextView
+                android:id="@+id/tvGithubUrl"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="6dp"
+                android:text="🔗 View on GitHub"
+                android:textColor="@color/blue_accent"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:clickable="true"
+                android:focusable="true" />
+
+        </LinearLayout>
+
+        <!-- How to Use Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/result_bg"
+            android:elevation="4dp"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="📖 How to Use This App"
+                android:textColor="@color/purple_blue_dark"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. On the main screen, select the billing MONTH from the dropdown.\n\n2. Enter your electricity UNITS USED (between 1 and 1000 kWh).\n\n3. Drag the REBATE slider to set a rebate percentage (0%–5%).\n\n4. Tap ⚡ CALCULATE BILL to see the result — total charges and final cost after rebate are shown instantly.\n\n5. Tap 💾 SAVE TO DATABASE to store the result for later review.\n\n6. Tap 📋 HISTORY to view all saved records. Tap any row to view full details, edit, or delete the record.\n\nRate Blocks Used:\n• 1–200 kWh → 21.8 sen/kWh\n• 201–300 kWh → 33.4 sen/kWh\n• 301–600 kWh → 51.6 sen/kWh\n• 601–1000 kWh → 54.6 sen/kWh"
+                android:textColor="@color/text_secondary"
+                android:textSize="13sp"
+                android:lineSpacingExtra="2dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
